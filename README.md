@@ -1,4 +1,4 @@
-# Laboratorio de gestion de vulnerabilidades con Wazuh
+# Laboratorio de gestión de vulnerabilidades con Wazuh
 
 **Detección → análisis → remediación → verificación** de una vulnerabilidad en un equipo con Windows 11.
 
