@@ -28,7 +28,7 @@ La detección relacionó la versión de software inventariada con información s
 
 ![Detección de la vulnerabilidad en Wazuh](screenshots/01-wazuh-detection.png)
 
-![Detalles del hallazgo en Wazuh](screenshots/02-vulnerability-details.png)
+![Detalles del hallazgo en Wazuh](02-vulnerability-details.png)
 
 ## 4. Análisis de la vulnerabilidad
 
