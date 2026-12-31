@@ -6,7 +6,7 @@
 
 Este laboratorio documenta un caso práctico de gestión de vulnerabilidades mediante Wazuh. El objetivo fue identificar un hallazgo crítico, investigar la información pública de la vulnerabilidad, actualizar el software afectado y evaluar el resultado desde el panel de monitorización.
 
-**Resultado observado:** después de actualizar Wireshark de la versión **4.6.2** a la **5.0.1**, el inventario de Wazuh pasó de **344 a 234 hallazgos de vulnerabilidad** y de **1 a 0 hallazgos críticos**.
+**Resultado observado:** Después de actualizar Wireshark de la versión **4.6.2** a la **5.0.1**, el inventario de Wazuh pasó de **344 a 234 hallazgos de vulnerabilidad** y de **1 a 0 hallazgos críticos**.
 
 ## 2. Entorno del laboratorio
 
