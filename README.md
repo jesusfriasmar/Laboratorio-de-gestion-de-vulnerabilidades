@@ -26,7 +26,7 @@ El **28 de diciembre de 2026**, el módulo **Vulnerability Detection** de Wazuh 
 
 La detección relacionó la versión de software inventariada con información sobre vulnerabilidades conocidas.
 
-![Detección de la vulnerabilidad en Wazuh](screenshots/01-wazuh-detection.png)
+![Detección de la vulnerabilidad en Wazuh](01-wazuh-detection.png)
 
 ![Detalles del hallazgo en Wazuh](02-vulnerability-details.png)
 
@@ -52,8 +52,8 @@ La detección relacionó la versión de software inventariada con información s
 
 Fuentes y evidencias consultadas:
 
-- [Ficha de Wazuh CTI](https://cti.wazuh.com/vulnerabilities/cves/CVE-2026-76886) · [Captura](screenshots/03-wazuh-cti.png)
-- [Ficha de NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76886) · [Captura](screenshots/04-nvd-analysis.png)
+- [Ficha de Wazuh CTI](https://cti.wazuh.com/vulnerabilities/cves/CVE-2026-76886) · [Captura](03-wazuh-cti.png)
+- [Ficha de NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76886) · [Captura](04-nvd-analysis.png)
 
 ## 5. Remediación
 
@@ -61,11 +61,11 @@ Se actualizó Wireshark de la versión **4.6.2** a la **5.0.1**. La versión ant
 
 **Antes de actualizar: Wireshark 4.6.2**
 
-![Versión de Wireshark antes de actualizar](screenshots/05-wireshark-before.png)
+![Versión de Wireshark antes de actualizar](05-wireshark-before.png)
 
 **Después de actualizar: Wireshark 5.0.1**
 
-![Versión de Wireshark después de actualizar](screenshots/06-wireshark-after.png)
+![Versión de Wireshark después de actualizar](06-wireshark-after.png)
 
 ## 6. Verificación de resultados
 
@@ -81,7 +81,7 @@ Tras la actualización y la sincronización posterior del inventario, el panel g
 
 La reducción fue de **110 hallazgos (aproximadamente un 32 %)**, cifra que coincide con los asociados inicialmente a Wireshark 4.6.2, aunque la comparación de totales no basta para atribuir cada cambio a la actualización.
 
-![Panel de Wazuh después de la actualización](screenshots/07-wazuh-remediation.png)
+![Panel de Wazuh después de la actualización](07-wazuh-remediation.png)
 
 ## 7. Lecciones aprendidas
 
